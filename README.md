@@ -46,4 +46,5 @@ implementation on synthetic disc images. PSP hardware launch testing is pending.
 - endrift (Archaemic) created the original slowdown fix. [LivePatch release](https://wololo.net/talk/viewtopic.php?t=10580)
 - Eternal248 made the European PPF. [FFHacktics release thread](https://ffhacktics.com/smf/index.php?topic=9208.0)
 - Nexus made the USA PPF. [FFHacktics release post](https://ffhacktics.com/smf/index.php?topic=9208.msg191230#msg191230)
-- The web patcher adapts the [GT PSP QoL patcher](https://github.com/rlcodi/gt-psp-qol/blob/1955a8b391b91444892a9cbdd6fd3a5beb238244/docs/patcher.js). [Web patcher source](docs) · [GPL-3.0](LICENSE)
+- Marc Robledo’s [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) provides the browser decoder in the reference patcher. [MIT license](https://github.com/rlcodi/gt-psp-qol/blob/main/docs/vendor/rompatcher/LICENSE)
+- [Web patcher source](docs) · [GPL-3.0](LICENSE)
