@@ -22,7 +22,7 @@ function refresh() {
   apply.disabled = iso.disabled || !iso.files.length;
   cancel.hidden = !worker;
   progress.hidden = !worker;
-  if (!worker) status.textContent = iso.files.length ? 'Ready to check your ISO.' : 'Choose an unmodified ISO.';
+  if (!worker) status.textContent = iso.files.length ? 'Ready to check your ISO.' : '';
 }
 
 function stop(message) {
