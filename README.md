@@ -43,10 +43,7 @@ implementation on synthetic disc images. PSP hardware launch testing is pending.
 
 ## Credits
 
-- **endrift (credited as Archaemic in the PPF release)** developed the original animation slowdown fix and released it as part of LivePatch. [Original LivePatch release post](https://wololo.net/talk/viewtopic.php?t=10580)
-- **Eternal248** converted the fix to PPF for the European release. The bundled file is Slowdown Fix Mark 2, version 2.0. [FFHacktics release thread](https://ffhacktics.com/smf/index.php?topic=9208.0) · [Author’s release listing](https://www.romhacking.net/hacks/979/) · [RetroAchievements archive](https://github.com/RetroAchievements/RAPatches/raw/main/PlayStation%20Portable/Fix/3236-FFT-SlowdownFix.zip)
-- **Nexus** published the USA PPF. The bundled mirror copy matches the reported CRC32 `0E08B5B8` for the original attachment. [FFHacktics release post](https://ffhacktics.com/smf/index.php?topic=9208.msg191230#msg191230) · [PPSSPP forum mirror post](https://forums.ppsspp.org/showthread.php?page=30&tid=1141) · [Checksum reference](https://retroachievements.org/forums/topic/13793?comment=246637)
-
-[FFT web patcher source](docs) · [GT PSP QoL patcher source](https://github.com/rlcodi/gt-psp-qol/blob/1955a8b391b91444892a9cbdd6fd3a5beb238244/docs/patcher.js)
-
-The browser patcher source is licensed under [GPL-3.0](LICENSE). The bundled PPF files are third-party releases outside that license grant.
+- endrift (Archaemic) created the original slowdown fix. [LivePatch release](https://wololo.net/talk/viewtopic.php?t=10580)
+- Eternal248 made the European PPF. [FFHacktics release thread](https://ffhacktics.com/smf/index.php?topic=9208.0)
+- Nexus made the USA PPF. [FFHacktics release post](https://ffhacktics.com/smf/index.php?topic=9208.msg191230#msg191230)
+- The web patcher adapts the [GT PSP QoL patcher](https://github.com/rlcodi/gt-psp-qol/blob/1955a8b391b91444892a9cbdd6fd3a5beb238244/docs/patcher.js). [Web patcher source](docs) · [GPL-3.0](LICENSE)
