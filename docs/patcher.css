@@ -6,7 +6,6 @@
   --muted-ink: #514d61;
   --blue: #075ba6;
   --deep-blue: #073f79;
-  --violet: #684a85;
   --border: #d9deea;
   --control-border: #788399;
   font-family: system-ui, sans-serif;
@@ -19,7 +18,8 @@
 body { margin: 0; }
 main { max-width: 680px; margin: 7vh auto; padding: 0 clamp(20px, 6vw, 52px) 32px; }
 header { border-top: 3px solid transparent; border-image: linear-gradient(90deg, #0879cf, #76569c 42%, #c74343 58%, #0879cf) 1; padding-top: 18px; margin-bottom: 28px; }
-.subtitle { color: var(--violet); font-weight: 600; margin: 8px 0 0; }
+.card-title { font-family: Georgia, serif; font-size: 1.25rem; line-height: 1.2; margin: 0 0 5px; }
+.description { font-size: .9375rem; margin: 0 0 14px; }
 h1 { font-family: Georgia, serif; margin: 0; font-size: clamp(1.65rem, 4.5vw, 2.35rem); line-height: 1.05; }
 form { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: clamp(16px, 4vw, 26px); }
 p { line-height: 1.5; }
