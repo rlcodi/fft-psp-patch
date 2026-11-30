@@ -22,7 +22,7 @@ main { max-width: 680px; margin: 7vh auto; padding: 0 clamp(20px, 6vw, 52px) 32p
 header { border-top: 3px solid transparent; border-image: linear-gradient(90deg, #0879cf, #76569c 42%, #c74343 58%, #0879cf) 1; padding-top: 18px; margin-bottom: 28px; }
 .series { color: var(--violet); font-weight: 600; margin: 0 0 8px; }
 h1, h2 { font-family: Georgia, serif; margin: 0; }
-h1 { font-size: clamp(2.2rem, 7vw, 3.5rem); line-height: 1.05; }
+h1 { font-size: clamp(1.65rem, 4.5vw, 2.35rem); line-height: 1.05; }
 h2 { font-size: 1.6rem; }
 form { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: clamp(16px, 4vw, 26px); }
 p { line-height: 1.5; }
