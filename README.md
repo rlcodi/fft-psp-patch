@@ -47,4 +47,3 @@ implementation on synthetic disc images. PSP hardware launch testing is pending.
 - Eternal248 made the European PPF. [FFHacktics release thread](https://ffhacktics.com/smf/index.php?topic=9208.0)
 - Nexus made the USA PPF. [FFHacktics release post](https://ffhacktics.com/smf/index.php?topic=9208.msg191230#msg191230)
 - Marc Robledo’s [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) provides the browser decoder in the reference patcher. [MIT license](https://github.com/rlcodi/gt-psp-qol/blob/main/docs/vendor/rompatcher/LICENSE)
-- [Web patcher source](docs) · [GPL-3.0](LICENSE)
