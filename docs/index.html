@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Apply the battle animation slowdown fix to a PSP ISO of Final Fantasy Tactics: The War of the Lions.">
+  <title>War of the Lions · PSP Slowdown Fix</title>
+  <link rel="stylesheet" href="patcher.css">
+  <script defer src="patcher.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="series">Final Fantasy Tactics</p>
+      <h1>The War of the Lions</h1>
+    </header>
+    <form id="patch-form">
+      <h2>PSP slowdown fix</h2>
+      <p>Remove the slowdown during spell and skill animations.</p>
+      <section class="iso-panel" aria-labelledby="iso-label">
+        <label id="iso-label" for="iso">Original game ISO</label>
+        <p id="iso-help">Use an unmodified USA or European <code>.iso</code>. The patcher detects the region automatically, and your ISO stays on your device.</p>
+        <input id="iso" type="file" accept=".iso" aria-describedby="iso-help">
+        <p id="status" role="status">Choose an unmodified ISO.</p>
+        <progress id="progress" aria-label="Patching progress" max="100" hidden></progress>
+      </section>
+      <div class="actions">
+        <button id="apply" type="submit" disabled>Apply patch</button>
+        <button id="cancel" type="button" hidden>Cancel</button>
+        <a id="download" hidden>Download patched ISO</a>
+      </div>
+    </form>
+    <footer>Slowdown fixes by Archaemic, Eternal248, and Nexus.
+      <a href="https://github.com/rlcodi/fft-psp-patch">Project source</a>
+    </footer>
+  </main>
+</body>
+</html>
