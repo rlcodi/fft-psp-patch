@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Apply the battle animation slowdown fix to a PSP ISO of Final Fantasy Tactics: The War of the Lions.">
   <title>FFT: The War of the Lions · PSP Slowdown Fix</title>
-  <link rel="stylesheet" href="patcher.css?v=8385b4f1ab3c">
-  <script defer src="patcher.js?v=1b798483643c"></script>
+  <link rel="stylesheet" href="patcher.css?v=04820fac4582">
+  <script defer src="patcher.js?v=568f0166c461"></script>
 </head>
 <body>
   <main>
@@ -18,7 +18,11 @@
       <section class="iso-panel" aria-labelledby="iso-label">
         <label id="iso-label" for="iso">Original PSP ISO</label>
         <p id="iso-help">USA or Europe. Your ISO stays on your device.</p>
-        <input id="iso" type="file" accept=".iso" aria-describedby="iso-help">
+        <div class="file-picker">
+          <input id="iso" type="file" accept=".iso" aria-describedby="iso-help">
+          <span class="file-picker-button" aria-hidden="true">Choose File</span>
+          <span id="iso-filename" class="file-picker-name" aria-hidden="true">No file chosen</span>
+        </div>
         <p id="status" role="status"></p>
         <progress id="progress" aria-label="Patching progress" max="100" hidden></progress>
       </section>

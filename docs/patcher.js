@@ -2,6 +2,7 @@
 
 const form = document.querySelector('#patch-form');
 const iso = document.querySelector('#iso');
+const filename = document.querySelector('#iso-filename');
 const apply = document.querySelector('#apply');
 const cancel = document.querySelector('#cancel');
 const status = document.querySelector('#status');
@@ -18,6 +19,8 @@ function clearDownload() {
 }
 
 function refresh() {
+  filename.title = iso.files[0]?.name ?? '';
+  filename.textContent = filename.title || 'No file chosen';
   iso.disabled = Boolean(worker);
   apply.disabled = iso.disabled || !iso.files.length;
   cancel.hidden = !worker;
