@@ -1,4 +1,4 @@
-# War of the Lions PSP slowdown patcher
+# War of the Lions PSP Slowdown Patcher
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![AI-assisted development](https://img.shields.io/badge/AI-assisted%20development-blueviolet.svg)](#credits)
@@ -16,7 +16,7 @@ The War of the Lions on PSP.
 | USA | ULUS-10297 | `0D6A3D9F` |
 | Europe | ULES-00850 | `0F7AE43C` |
 
-## Using the browser patcher
+## Using the Browser Patcher
 
 Choose your unmodified `.iso`, click **Apply patch**, then **Download patched ISO**.
 The patcher detects the release by CRC32 and checks the selected PPF against its
@@ -25,7 +25,7 @@ SHA-256 digest. Your ISO stays on your device.
 For manual patching, download the [USA PPF](docs/patches/usa.ppf) or
 [European PPF](docs/patches/europe.ppf) and apply it to the matching original ISO.
 
-## Running locally
+## Running Locally
 
 Run this from the repository root, then open <http://127.0.0.1:8000/>.
 
