@@ -18,7 +18,7 @@ The War of the Lions on PSP.
 
 ## Using the Browser Patcher
 
-Choose your unmodified `.iso`, click **Apply patch**, then **Download patched ISO**.
+Choose your unmodified `.iso`, click **Apply patch**, then **Download Patched ISO**.
 The patcher detects the release by CRC32 and checks the selected PPF against its
 SHA-256 digest. Your ISO stays on your device.
 
@@ -40,6 +40,8 @@ The site uses static HTML, CSS, and JavaScript. GitHub Pages serves it from
 
 Both bundled PPFs produced byte-for-byte matches against an independent PPF
 implementation on synthetic disc images. PSP hardware launch testing is pending.
+
+The GPL-3.0 license covers the browser patcher source. The bundled PPFs retain their original terms.
 
 ## Credits
 
