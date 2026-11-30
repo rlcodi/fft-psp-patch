@@ -22,7 +22,7 @@ function refresh() {
   filename.title = iso.files[0]?.name ?? '';
   filename.textContent = filename.title || 'No file chosen';
   iso.disabled = Boolean(worker);
-  apply.disabled = iso.disabled || !iso.files.length;
+  apply.disabled = Boolean(downloadUrl) || iso.disabled || !iso.files.length;
   cancel.hidden = !worker;
   progress.hidden = !worker;
   if (!worker) status.textContent = iso.files.length ? 'Ready to check your ISO.' : '';
